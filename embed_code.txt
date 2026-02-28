@@ -1,0 +1,8 @@
+Video URL:
+https://samamtjabrain.github.io/player/?list=https://raw.githubusercontent.com/samamtjabrain/ef36d7082ea10e5a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://samamtjabrain.github.io/player/?list=https://raw.githubusercontent.com/samamtjabrain/ef36d7082ea10e5a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/cdcfb31e2a6d9222071c55d4ef1529d8.ass

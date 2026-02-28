@@ -1,0 +1,415 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 766
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:48.64,0:00:49.68,Default,,0,0,0,,Mr. President?
+Dialogue: 0,0:00:49.80,0:00:51.68,Default,,0,0,0,,Mr. President? Mr. President?
+Dialogue: 0,0:00:51.80,0:00:54.64,Default,,0,0,0,,Any truth to the rumours\Nthat Andy likes Sarah?
+Dialogue: 0,0:00:54.84,0:00:56.08,Default,,0,0,0,,Whoo!
+Dialogue: 0,0:00:57.56,0:01:00.72,Default,,0,0,0,,Oh, we've had some\Nintelligence chat about that,
+Dialogue: 0,0:01:00.84,0:01:02.16,Default,,0,0,0,,but there's nothing definite.
+Dialogue: 0,0:01:02.28,0:01:03.08,Default,,0,0,0,,Mr. President,
+Dialogue: 0,0:01:03.52,0:01:04.96,Default,,0,0,0,,how do you respond to accusations
+Dialogue: 0,0:01:05.08,0:01:08.04,Default,,0,0,0,,by your opponent that\Nyou farted in math class?
+Dialogue: 0,0:01:08.36,0:01:10.84,Default,,0,0,0,,I would rather not\Nstoop to his level,
+Dialogue: 0,0:01:10.96,0:01:12.56,Default,,0,0,0,,but if I must respond,
+Dialogue: 0,0:01:12.68,0:01:14.16,Default,,0,0,0,,then let me just say
+Dialogue: 0,0:01:14.28,0:01:16.88,Default,,0,0,0,,that he who smelt it, dealt it.
+Dialogue: 0,0:01:17.00,0:01:17.92,Default,,0,0,0,,Mr. President?
+Dialogue: 0,0:01:18.04,0:01:20.28,Default,,0,0,0,,Now, that's enough questions,\Npeople.
+Dialogue: 0,0:01:20.44,0:01:22.12,Default,,0,0,0,,I want to concentrate on today's
+Dialogue: 0,0:01:22.24,0:01:25.36,Default,,0,0,0,,historic negotiations\Nwith the school board.
+Dialogue: 0,0:01:25.48,0:01:27.56,Default,,0,0,0,,As your fourth-grade President,
+Dialogue: 0,0:01:27.68,0:01:30.12,Default,,0,0,0,,I will demand shorter school days,
+Dialogue: 0,0:01:30.24,0:01:32.64,Default,,0,0,0,,and mandatory pizza lunches!
+Dialogue: 0,0:01:33.64,0:01:37.08,Default,,0,0,0,,And y'all just see\Nif anybody stops me.
+Dialogue: 0,0:01:38.92,0:01:40.48,Default,,0,0,0,,Good afternoon, Mr. President.
+Dialogue: 0,0:01:40.60,0:01:42.16,Default,,0,0,0,,Your security is\Nat a heightened risk
+Dialogue: 0,0:01:42.28,0:01:45.24,Default,,0,0,0,,for the bus ride from school\Nto your negotiations at City Hall.
+Dialogue: 0,0:01:45.44,0:01:46.72,Default,,0,0,0,,Therefore, The Kids Next Door
+Dialogue: 0,0:01:46.84,0:01:48.68,Default,,0,0,0,,will take over your\Nprotection from here.
+Dialogue: 0,0:01:48.80,0:01:50.00,Default,,0,0,0,,Sweet.
+Dialogue: 0,0:01:50.24,0:01:50.96,Default,,0,0,0,,Kickball?
+Dialogue: 0,0:01:51.08,0:01:51.92,Default,,0,0,0,,You know it.
+Dialogue: 0,0:01:53.16,0:01:54.64,Default,,0,0,0,,Well, that's fine.
+Dialogue: 0,0:01:54.76,0:01:56.28,Default,,0,0,0,,That's real fine.
+Dialogue: 0,0:01:56.92,0:01:58.12,Default,,0,0,0,,To be honest, Nigel,
+Dialogue: 0,0:01:58.32,0:02:00.28,Default,,0,0,0,,I'm scared like the dickens.
+Dialogue: 0,0:02:00.44,0:02:02.56,Default,,0,0,0,,Don't worry, sir,\Nit's all under control.
+Dialogue: 0,0:02:03.04,0:02:05.40,Default,,0,0,0,,If you'd just follow me,\NMr. President.
+Dialogue: 0,0:02:05.52,0:02:07.52,Default,,0,0,0,,Don't mind if I do, Abigail.
+Dialogue: 0,0:02:07.64,0:02:09.04,Default,,0,0,0,,Woah, woah, woah!
+Dialogue: 0,0:02:09.20,0:02:11.84,Default,,0,0,0,,Where do you think\Nyou're going, sister?
+Dialogue: 0,0:02:12.12,0:02:14.36,Default,,0,0,0,,But I go everywhere\Nwith the President.
+Dialogue: 0,0:02:14.48,0:02:15.92,Default,,0,0,0,,It's all right, Numbuh 4.
+Dialogue: 0,0:02:16.04,0:02:19.76,Default,,0,0,0,,Anna's been my trusted advisor\Nfor well over a semester.
+Dialogue: 0,0:02:19.88,0:02:21.32,Default,,0,0,0,,Nope. No civilians.
+Dialogue: 0,0:02:21.44,0:02:22.92,Default,,0,0,0,,You've got to be kidding me!
+Dialogue: 0,0:02:23.12,0:02:25.44,Default,,0,0,0,,I have all of his notes,\Nfor crying out loud!
+Dialogue: 0,0:02:25.56,0:02:28.04,Default,,0,0,0,,Now, Anna, let's not make a scene.
+Dialogue: 0,0:02:28.16,0:02:30.28,Default,,0,0,0,,Better to play it\NThe Kids Next Door's way.
+Dialogue: 0,0:02:30.40,0:02:33.36,Default,,0,0,0,,Yeah, better to play it our way.
+Dialogue: 0,0:02:36.24,0:02:38.80,Default,,0,0,0,,My entry to school bus one\Nwas blocked.
+Dialogue: 0,0:02:39.16,0:02:40.52,Default,,0,0,0,,No matter.
+Dialogue: 0,0:02:40.84,0:02:43.28,Default,,0,0,0,,We have other plans.
+Dialogue: 0,0:02:45.52,0:02:46.64,Default,,0,0,0,,Route planning confirmed.
+Dialogue: 0,0:02:46.72,0:02:47.36,Default,,0,0,0,,Check.
+Dialogue: 0,0:02:47.48,0:02:49.00,Default,,0,0,0,,Sub-sector decoy teams confirmed.
+Dialogue: 0,0:02:49.12,0:02:49.72,Default,,0,0,0,,Check.
+Dialogue: 0,0:02:49.84,0:02:52.72,Default,,0,0,0,,Numbuh 24, is the final\Nperimeter check all clear?
+Dialogue: 0,0:02:54.48,0:02:55.84,Default,,0,0,0,,Roger that, Numbuh 24.
+Dialogue: 0,0:02:56.20,0:02:56.84,Default,,0,0,0,,All units.
+Dialogue: 0,0:02:56.96,0:02:58.80,Default,,0,0,0,,The duckling is secure in\Nschool bus one.
+Dialogue: 0,0:02:58.92,0:03:00.64,Default,,0,0,0,,Commencing operation President!
+Dialogue: 0,0:03:18.16,0:03:20.00,Default,,0,0,0,,Please, try to relax, Mr. President.
+Dialogue: 0,0:03:20.12,0:03:20.92,Default,,0,0,0,,You won't find a more
+Dialogue: 0,0:03:21.04,0:03:23.12,Default,,0,0,0,,professional security\Ndetail anywhere.
+Dialogue: 0,0:03:23.24,0:03:24.04,Default,,0,0,0,,Whee!
+Dialogue: 0,0:03:28.56,0:03:30.56,Default,,0,0,0,,Free ice cream!
+Dialogue: 0,0:03:33.88,0:03:35.12,Default,,0,0,0,,Oh, yeah, baby.
+Dialogue: 0,0:03:35.24,0:03:37.36,Default,,0,0,0,,I definitely brake\Nfor blurble-berry.
+Dialogue: 0,0:03:38.32,0:03:39.12,Default,,0,0,0,,Ice cream?
+Dialogue: 0,0:03:39.24,0:03:42.28,Default,,0,0,0,,Oh, for the love of...\Nwe're on a mission!
+Dialogue: 0,0:03:42.40,0:03:44.44,Default,,0,0,0,,Oh, that's okay.
+Dialogue: 0,0:03:44.56,0:03:46.20,Default,,0,0,0,,I'll just get some for later then.
+Dialogue: 0,0:03:46.40,0:03:48.36,Default,,0,0,0,,Oh, fine.
+Dialogue: 0,0:03:48.48,0:03:51.32,Default,,0,0,0,,Just make sure it's none of that\Nfrozen yoghurt... hey!
+Dialogue: 0,0:03:53.16,0:03:54.04,Default,,0,0,0,,It's a trap!
+Dialogue: 0,0:03:54.16,0:03:56.76,Default,,0,0,0,,Numbuh 2, get us out of here now!
+Dialogue: 0,0:04:01.56,0:04:03.16,Default,,0,0,0,,Wa-a-a-it!
+Dialogue: 0,0:04:03.44,0:04:07.44,Default,,0,0,0,,You forgot to tell me\Nwhat flavours you wanted.
+Dialogue: 0,0:04:10.76,0:04:11.84,Default,,0,0,0,,Heads up, y'all.
+Dialogue: 0,0:04:11.96,0:04:13.36,Default,,0,0,0,,We're about to get creamed!
+Dialogue: 0,0:04:15.84,0:04:17.24,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:04:17.36,0:04:18.68,Default,,0,0,0,,Ice cream men.
+Dialogue: 0,0:04:18.84,0:04:20.28,Default,,0,0,0,,It seems the delightful children
+Dialogue: 0,0:04:20.40,0:04:21.64,Default,,0,0,0,,don't want you to get to city hall,
+Dialogue: 0,0:04:21.76,0:04:23.44,Default,,0,0,0,,so they're calling out the big guns.
+Dialogue: 0,0:04:23.56,0:04:26.32,Default,,0,0,0,,Come on, you lousy soda jerks!
+Dialogue: 0,0:04:31.60,0:04:32.64,Default,,0,0,0,,Oh, nuts!
+Dialogue: 0,0:04:35.88,0:04:36.88,Default,,0,0,0,,Sprinkles, too?
+Dialogue: 0,0:04:37.00,0:04:39.68,Default,,0,0,0,,Numbuh 4, Numbuh 5,\Nlet's pull out the stops.
+Dialogue: 0,0:04:39.80,0:04:41.32,Default,,0,0,0,,Numbuh 5 is on it.
+Dialogue: 0,0:04:42.08,0:04:43.00,Default,,0,0,0,,Hang on.
+Dialogue: 0,0:04:44.84,0:04:46.40,Default,,0,0,0,,Signs away.
+Dialogue: 0,0:04:57.04,0:04:58.84,Default,,0,0,0,,Why, you rotten...
+Dialogue: 0,0:05:01.84,0:05:03.32,Default,,0,0,0,,You're good to go, Numbuh 1.
+Dialogue: 0,0:05:03.44,0:05:04.52,Default,,0,0,0,,Well done, Numbuh 5.
+Dialogue: 0,0:05:04.60,0:05:06.36,Default,,0,0,0,,Better patrol the area\Nfor more traps.
+Dialogue: 0,0:05:06.44,0:05:07.08,Default,,0,0,0,,Copy.
+Dialogue: 0,0:05:07.24,0:05:08.64,Default,,0,0,0,,Don't sweat it, Numbuh 1.
+Dialogue: 0,0:05:08.76,0:05:11.08,Default,,0,0,0,,Ain't nothing gonna get\Nbetween us and the...
+Dialogue: 0,0:05:15.32,0:05:16.24,Default,,0,0,0,,Numbuh 4!
+Dialogue: 0,0:05:28.28,0:05:30.40,Default,,0,0,0,,He's two scoops away!
+Dialogue: 0,0:05:30.52,0:05:31.36,Default,,0,0,0,,They're gaining!
+Dialogue: 0,0:05:31.48,0:05:32.76,Default,,0,0,0,,Then it looks like it's time
+Dialogue: 0,0:05:32.88,0:05:35.16,Default,,0,0,0,,to hand in my... homework!
+Dialogue: 0,0:05:43.96,0:05:45.68,Default,,0,0,0,,Do you think that's all of them?
+Dialogue: 0,0:05:45.80,0:05:48.28,Default,,0,0,0,,I'd imagine so-o-o-o-o-o!
+Dialogue: 0,0:05:52.44,0:05:54.52,Default,,0,0,0,,Numbuh 2, pull vertical now.
+Dialogue: 0,0:05:54.64,0:05:55.48,Default,,0,0,0,,I'm on it.
+Dialogue: 0,0:06:04.72,0:06:05.84,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:06:05.96,0:06:08.32,Default,,0,0,0,,We're out of range of their\Nsoft-serve-to-air missiles,
+Dialogue: 0,0:06:08.44,0:06:09.76,Default,,0,0,0,,so things should quiet down now.
+Dialogue: 0,0:06:09.88,0:06:12.60,Default,,0,0,0,,That was closer than\Nlast year's election.
+Dialogue: 0,0:06:13.04,0:06:14.44,Default,,0,0,0,,Good one, Mr. President.
+Dialogue: 0,0:06:14.64,0:06:16.52,Default,,0,0,0,,You know, Nigel, I have to admit,
+Dialogue: 0,0:06:16.64,0:06:18.16,Default,,0,0,0,,I'm a little jealous of you.
+Dialogue: 0,0:06:18.44,0:06:20.60,Default,,0,0,0,,You're the leader\Nof The Kids Next Door,
+Dialogue: 0,0:06:20.72,0:06:23.36,Default,,0,0,0,,you got a great girlfriend, but me,
+Dialogue: 0,0:06:23.64,0:06:25.64,Default,,0,0,0,,I'm just not brave enough to fight,
+Dialogue: 0,0:06:25.80,0:06:28.16,Default,,0,0,0,,or even ask out\Nthe gal of my dreams.
+Dialogue: 0,0:06:28.32,0:06:29.76,Default,,0,0,0,,You are brave.
+Dialogue: 0,0:06:29.88,0:06:31.36,Default,,0,0,0,,Standing up to a bunch of adults
+Dialogue: 0,0:06:31.48,0:06:33.92,Default,,0,0,0,,at the school board and\Ndemanding shorter school days is
+Dialogue: 0,0:06:34.04,0:06:35.64,Default,,0,0,0,,the very definition of bravery.
+Dialogue: 0,0:06:35.84,0:06:37.24,Default,,0,0,0,,Oh, thanks, Nigel.
+Dialogue: 0,0:06:37.44,0:06:39.40,Default,,0,0,0,,So who'd you vote for\Nin the election?
+Dialogue: 0,0:06:40.64,0:06:43.08,Default,,0,0,0,,Oh, um... Muffie Jenkins?
+Dialogue: 0,0:06:43.20,0:06:44.96,Default,,0,0,0,,Muffie Jenkins?
+Dialogue: 0,0:06:45.08,0:06:47.32,Default,,0,0,0,,Well, I thought it\Nwas a popularity contest.
+Dialogue: 0,0:06:47.44,0:06:48.64,Default,,0,0,0,,It is not a...
+Dialogue: 0,0:06:49.48,0:06:50.44,Default,,0,0,0,,What was that?
+Dialogue: 0,0:06:53.16,0:06:54.56,Default,,0,0,0,,Numbuh 2, look out!
+Dialogue: 0,0:07:03.12,0:07:04.04,Default,,0,0,0,,Aw, man.
+Dialogue: 0,0:07:04.16,0:07:07.72,Default,,0,0,0,,Numbuh 2!
+Dialogue: 0,0:07:07.84,0:07:09.84,Default,,0,0,0,,We're so sorry
+Dialogue: 0,0:07:09.96,0:07:13.08,Default,,0,0,0,,we couldn't join you in person,\NNigel.
+Dialogue: 0,0:07:14.12,0:07:16.20,Default,,0,0,0,,But we thought our Android
+Dialogue: 0,0:07:16.32,0:07:18.96,Default,,0,0,0,,would be better suited\Nto this task...
+Dialogue: 0,0:07:19.28,0:07:21.16,Default,,0,0,0,,Or should we say...
+Dialogue: 0,0:07:21.36,0:07:25.12,Default,,0,0,0,,your fourth-grade President.
+Dialogue: 0,0:07:25.28,0:07:27.44,Default,,0,0,0,,So, that's your game, is it?
+Dialogue: 0,0:07:27.56,0:07:29.28,Default,,0,0,0,,Too chicken to do\Nyour own dirty work
+Dialogue: 0,0:07:29.40,0:07:31.08,Default,,0,0,0,,so you sent a robot!
+Dialogue: 0,0:07:31.36,0:07:33.64,Default,,0,0,0,,Sticks and stones, Nigel.
+Dialogue: 0,0:07:33.76,0:07:37.04,Default,,0,0,0,,And speaking of breaking bones.
+Dialogue: 0,0:07:38.00,0:07:41.04,Default,,0,0,0,,I suggest you fasten\Nyour seatbelt, Mr. President.
+Dialogue: 0,0:07:41.24,0:07:43.76,Default,,0,0,0,,Not bad, deluded children\Nfrom down the lane,
+Dialogue: 0,0:07:43.88,0:07:45.68,Default,,0,0,0,,but it'd be a shame\Nif all your plans
+Dialogue: 0,0:07:45.80,0:07:48.28,Default,,0,0,0,,disappeared into thin air,\Nwouldn't it?
+Dialogue: 0,0:07:48.68,0:07:50.16,Default,,0,0,0,,What's that supposed to...
+Dialogue: 0,0:07:50.28,0:07:52.52,Default,,0,0,0,,Hey! What are you...
+Dialogue: 0,0:07:59.80,0:08:02.36,Default,,0,0,0,,Sometimes,\Nit's just too easy, Mr Pres--
+Dialogue: 0,0:08:13.12,0:08:13.96,Default,,0,0,0,,Boo!
+Dialogue: 0,0:08:14.28,0:08:15.84,Default,,0,0,0,,Are you ready, Nigel,
+Dialogue: 0,0:08:15.96,0:08:19.28,Default,,0,0,0,,'cause I'm about to commit\Nan impeachable offence.
+Dialogue: 0,0:08:19.40,0:08:20.20,Default,,0,0,0,,Hey!
+Dialogue: 0,0:08:21.12,0:08:22.96,Default,,0,0,0,,Brave I ain't,
+Dialogue: 0,0:08:23.08,0:08:26.68,Default,,0,0,0,,but I reckon I can handle\Na tin can like you!
+Dialogue: 0,0:08:29.44,0:08:30.84,Default,,0,0,0,,Mr. President!
+Dialogue: 0,0:08:37.72,0:08:41.68,Default,,0,0,0,,This school ain't big enough\Nfor the both of us.
+Dialogue: 0,0:08:41.80,0:08:45.80,Default,,0,0,0,,Now, get... off... my... bus!
+Dialogue: 0,0:08:49.64,0:08:51.76,Default,,0,0,0,,Let's step on it,\Nshall we, Numbuh 1?
+Dialogue: 0,0:08:51.92,0:08:54.48,Default,,0,0,0,,I'd prefer not to be late\Nfor my appointment.
+Dialogue: 0,0:08:54.60,0:08:56.52,Default,,0,0,0,,By your command, Mr. President.
+Dialogue: 0,0:09:05.20,0:09:06.44,Default,,0,0,0,,Hey, what gives?
+Dialogue: 0,0:09:06.76,0:09:08.08,Default,,0,0,0,,This ain't city hall.
+Dialogue: 0,0:09:08.32,0:09:09.20,Default,,0,0,0,,No, it isn't.
+Dialogue: 0,0:09:09.56,0:09:12.24,Default,,0,0,0,,But then, you're not the President.
+Dialogue: 0,0:09:14.08,0:09:14.88,Default,,0,0,0,,Now!
+Dialogue: 0,0:09:19.52,0:09:22.08,Default,,0,0,0,,- What's happening, Nigel?\N- Nigel!
+Dialogue: 0,0:09:22.20,0:09:24.04,Default,,0,0,0,,What are you doing to our robot?
+Dialogue: 0,0:09:24.16,0:09:25.76,Default,,0,0,0,,Tough luck, creeps.
+Dialogue: 0,0:09:25.88,0:09:27.44,Default,,0,0,0,,You almost pulled it off,
+Dialogue: 0,0:09:27.56,0:09:29.84,Default,,0,0,0,,but we're going to have\Nto scrap your plans.
+Dialogue: 0,0:09:42.00,0:09:44.24,Default,,0,0,0,,Once again, you're recalled,
+Dialogue: 0,0:09:44.36,0:09:45.24,Default,,0,0,0,,delightful children.
+Dialogue: 0,0:09:45.36,0:09:47.56,Default,,0,0,0,,You'll pay for this, Nigel Uno!
+Dialogue: 0,0:09:51.88,0:09:53.48,Default,,0,0,0,,This is your stop, Mr. President.
+Dialogue: 0,0:09:53.60,0:09:54.80,Default,,0,0,0,,Sorry about your hat.
+Dialogue: 0,0:09:54.92,0:09:56.12,Default,,0,0,0,,That's all right.
+Dialogue: 0,0:09:56.24,0:09:58.08,Default,,0,0,0,,As fourth-grade president,
+Dialogue: 0,0:09:58.20,0:10:01.56,Default,,0,0,0,,I want to thank you and your team\Nfor such heroics.
+Dialogue: 0,0:10:01.68,0:10:03.12,Default,,0,0,0,,Aw, it's what we do.
+Dialogue: 0,0:10:03.24,0:10:04.76,Default,,0,0,0,,Good luck with the negotiations.
+Dialogue: 0,0:10:04.88,0:10:06.84,Default,,0,0,0,,Compared to getting here,
+Dialogue: 0,0:10:06.96,0:10:08.92,Default,,0,0,0,,they'll be a piece of cake.
+Dialogue: 0,0:10:11.76,0:10:13.32,Default,,0,0,0,,Yo, Ricky!
+Dialogue: 0,0:10:13.52,0:10:15.36,Default,,0,0,0,,Next round of sodas on me.
+Dialogue: 0,0:10:15.64,0:10:17.92,Default,,0,0,0,,Well, here's to a job well done.
+Dialogue: 0,0:10:18.08,0:10:20.12,Default,,0,0,0,,Those delightful dweebs\Npulled out all the stops,
+Dialogue: 0,0:10:20.24,0:10:21.52,Default,,0,0,0,,but we stuck it to them.
+Dialogue: 0,0:10:21.64,0:10:22.64,Default,,0,0,0,,Thanks to you guys,
+Dialogue: 0,0:10:22.76,0:10:25.32,Default,,0,0,0,,kids all over school\Nwill be going home early.
+Dialogue: 0,0:10:25.68,0:10:28.04,Default,,0,0,0,,Hey, Numbuh 5\Nwould drink to that, baby!
+Dialogue: 0,0:10:28.16,0:10:30.36,Default,,0,0,0,,Hey, quiet, youse guys,\Nthey're starting.
+Dialogue: 0,0:10:30.52,0:10:31.92,Default,,0,0,0,,Boys and girls,
+Dialogue: 0,0:10:32.28,0:10:34.84,Default,,0,0,0,,the President of\Nthe fourth-grade class.
+Dialogue: 0,0:10:35.20,0:10:37.96,Default,,0,0,0,,I met with school officials today,
+Dialogue: 0,0:10:38.08,0:10:40.44,Default,,0,0,0,,and I'm pleased to announce
+Dialogue: 0,0:10:40.56,0:10:44.96,Default,,0,0,0,,that school\Nwill no longer end at 3:00 P.M.
+Dialogue: 0,0:10:45.16,0:10:46.56,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:10:46.80,0:10:48.56,Default,,0,0,0,,That's right.
+Dialogue: 0,0:10:48.80,0:10:54.16,Default,,0,0,0,,School will now end at 8:25 P.M.
+Dialogue: 0,0:10:56.40,0:10:59.04,Default,,0,0,0,,And there will be no lunch break,
+Dialogue: 0,0:10:59.16,0:11:02.40,Default,,0,0,0,,and triple homework for everyone.
+Dialogue: 0,0:11:02.56,0:11:05.60,Default,,0,0,0,,Isn't that right, father?
+Dialogue: 0,0:11:43.48,0:11:45.76,Default,,0,0,0,,Dr. Suarez to Popsicology, please.
+Dialogue: 0,0:11:45.88,0:11:47.48,Default,,0,0,0,,Dr. Suarez to Popsicology.
+Dialogue: 0,0:11:49.04,0:11:52.88,Default,,0,0,0,,Dr. Suarez to Popsicology.
+Dialogue: 0,0:12:08.04,0:12:10.12,Default,,0,0,0,,I am Numbuh 1 of The Kids Next Door.
+Dialogue: 0,0:12:10.24,0:12:11.32,Default,,0,0,0,,We have received intelligence
+Dialogue: 0,0:12:11.44,0:12:12.52,Default,,0,0,0,,that one of our fellow operatives
+Dialogue: 0,0:12:12.64,0:12:14.84,Default,,0,0,0,,has been injured and\Nis being treated in this facility.
+Dialogue: 0,0:12:14.96,0:12:16.04,Default,,0,0,0,,As of the last three months,
+Dialogue: 0,0:12:16.16,0:12:17.40,Default,,0,0,0,,every Kids Next Door operative
+Dialogue: 0,0:12:17.52,0:12:18.44,Default,,0,0,0,,that has been in this hospital
+Dialogue: 0,0:12:18.56,0:12:19.92,Default,,0,0,0,,has been attacked by an enemy agent
+Dialogue: 0,0:12:20.04,0:12:21.84,Default,,0,0,0,,and had their brain scramblified.
+Dialogue: 0,0:12:22.04,0:12:23.76,Default,,0,0,0,,Because of your lack of security,
+Dialogue: 0,0:12:23.88,0:12:25.00,Default,,0,0,0,,global Kids Next Door command
+Dialogue: 0,0:12:25.12,0:12:26.76,Default,,0,0,0,,has ordered my team to\Nprotect the patient
+Dialogue: 0,0:12:26.88,0:12:28.44,Default,,0,0,0,,from adult attack at all costs.
+Dialogue: 0,0:12:28.56,0:12:30.68,Default,,0,0,0,,I will require blueprints\Nof this entire facility,
+Dialogue: 0,0:12:30.80,0:12:32.32,Default,,0,0,0,,including information\Non all entry points
+Dialogue: 0,0:12:32.44,0:12:33.48,Default,,0,0,0,,and emergency exits.
+Dialogue: 0,0:12:33.60,0:12:35.32,Default,,0,0,0,,I will also require retina scans
+Dialogue: 0,0:12:35.44,0:12:37.92,Default,,0,0,0,,and fingerprints of the entire\Nstaff over the age of 13,
+Dialogue: 0,0:12:38.04,0:12:39.32,Default,,0,0,0,,access to your computer networks,
+Dialogue: 0,0:12:39.44,0:12:41.40,Default,,0,0,0,,and details of your\Naerial defence systems.
+Dialogue: 0,0:12:43.64,0:12:44.44,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:45.40,0:12:46.40,Default,,0,0,0,,Hello?
+Dialogue: 0,0:12:46.52,0:12:48.08,Default,,0,0,0,,Ah, hello!
+Dialogue: 0,0:12:48.24,0:12:49.60,Default,,0,0,0,,How can I help you?
+Dialogue: 0,0:12:49.96,0:12:50.76,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:12:51.16,0:12:52.12,Default,,0,0,0,,I am Numbuh 1 of...
+Dialogue: 0,0:12:52.24,0:12:53.32,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:12:53.44,0:12:56.12,Default,,0,0,0,,Tell me, tell me,\Ntell me, tell me, now!
+Dialogue: 0,0:12:56.24,0:12:57.92,Default,,0,0,0,,Now, now, now, now, now, now,
+Dialogue: 0,0:12:58.04,0:12:59.92,Default,,0,0,0,,now, no-o-o-o-w!
+Dialogue: 0,0:13:01.28,0:13:05.04,Default,,0,0,0,,Uh, could you please direct us\Nto Dr. Lincoln?
+Dialogue: 0,0:13:05.28,0:13:08.48,Default,,0,0,0,,He's my daddy, and he's taking\Ncare of one of our friends.
+Dialogue: 0,0:13:08.60,0:13:09.88,Default,,0,0,0,,Is that your poor friend
+Dialogue: 0,0:13:10.00,0:13:11.88,Default,,0,0,0,,Dr. Lincoln's operating on\Nright now?
+Dialogue: 0,0:13:16.16,0:13:18.48,Default,,0,0,0,,We've got to get\Nto that operating room.
+Dialogue: 0,0:13:18.76,0:13:19.68,Default,,0,0,0,,Where is it?
+Dialogue: 0,0:13:19.80,0:13:21.12,Default,,0,0,0,,Oh, you kids just can't go
+Dialogue: 0,0:13:21.24,0:13:23.48,Default,,0,0,0,,barging into an operating room\Nduring surgery.
+Dialogue: 0,0:13:23.60,0:13:27.84,Default,,0,0,0,,Besides, visiting hours are...
+Dialogue: 0,0:13:28.60,0:13:29.40,Default,,0,0,0,,over!
+Dialogue: 0,0:13:31.76,0:13:33.88,Default,,0,0,0,,We should never have sent him on
+Dialogue: 0,0:13:34.00,0:13:36.92,Default,,0,0,0,,such a dangerous mission.
+Dialogue: 0,0:13:37.72,0:13:38.88,Default,,0,0,0,,Don't worry, Numbuh 3.
+Dialogue: 0,0:13:39.00,0:13:40.04,Default,,0,0,0,,He's a strong guy.
+Dialogue: 0,0:13:40.16,0:13:41.00,Default,,0,0,0,,He'll pull through.
+Dialogue: 0,0:13:41.20,0:13:44.72,Default,,0,0,0,,Yeah, good, old what's-his-face.
+Dialogue: 0,0:13:44.88,0:13:45.96,Default,,0,0,0,,He'll be fine.
+Dialogue: 0,0:13:46.76,0:13:48.88,Default,,0,0,0,,Who are we supposed\Nto be protecting, again?
+Dialogue: 0,0:13:49.08,0:13:50.04,Default,,0,0,0,,Listen up, guys.
+Dialogue: 0,0:13:50.16,0:13:51.24,Default,,0,0,0,,Visiting hours or not,
+Dialogue: 0,0:13:51.36,0:13:52.92,Default,,0,0,0,,we've got to find\Nour fellow operative
+Dialogue: 0,0:13:53.04,0:13:54.72,Default,,0,0,0,,before enemy agents get to him.
+Dialogue: 0,0:13:54.84,0:13:56.52,Default,,0,0,0,,Numbuhs 2 and 5, you go that way.
+Dialogue: 0,0:13:56.64,0:13:58.32,Default,,0,0,0,,Numbuhs 3 and 4,\Nyou check through there.
+Dialogue: 0,0:13:58.44,0:13:59.36,Default,,0,0,0,,I'll go on my own.
+Dialogue: 0,0:13:59.48,0:14:00.48,Default,,0,0,0,,If anyone finds him,
+Dialogue: 0,0:14:00.60,0:14:02.32,Default,,0,0,0,,give the others a call\Non your communicator,
+Dialogue: 0,0:14:02.44,0:14:03.24,Default,,0,0,0,,and we'll all come running.
+Dialogue: 0,0:14:03.36,0:14:04.12,Default,,0,0,0,,Let's move!
+Dialogue: 0,0:14:04.24,0:14:05.16,Default,,0,0,0,,Oh, yeah, baby.
+Dialogue: 0,0:14:05.96,0:14:07.00,Default,,0,0,0,,And Numbuh 3...
+Dialogue: 0,0:14:09.24,0:14:10.68,Default,,0,0,0,,He's going to be okay.
+Dialogue: 0,0:14:13.44,0:14:14.84,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:14:38.64,0:14:39.76,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:14:41.28,0:14:42.08,Default,,0,0,0,,Sponge bath.
+Dialogue: 0,0:14:42.28,0:14:43.72,Default,,0,0,0,,So, what are you doing for lunch?
+Dialogue: 0,0:14:44.04,0:14:45.20,Default,,0,0,0,,Quick, split up.
+Dialogue: 0,0:14:45.32,0:14:47.64,Default,,0,0,0,,That's good for the\Nendoplasmic reticulum.
+Dialogue: 0,0:14:47.76,0:14:48.92,Default,,0,0,0,,Oh, you're telling me.
+Dialogue: 0,0:14:49.04,0:14:51.76,Default,,0,0,0,,My endoplasmic reticulum's\Nbeen off the charts lately.
+Dialogue: 0,0:14:52.60,0:14:53.28,Default,,0,0,0,,Not mine.
+Dialogue: 0,0:14:53.40,0:14:55.32,Default,,0,0,0,,Mine looks like a shrivelled-up\Ncasaba melon.
+Dialogue: 0,0:14:57.92,0:14:59.04,Default,,0,0,0,,Dad's office?
+Dialogue: 0,0:14:59.96,0:15:02.16,Default,,0,0,0,,He must still be\Nin the operating room.
+Dialogue: 0,0:15:10.84,0:15:13.84,Default,,0,0,0,,Uh, Dr. Lincoln's office.
+Dialogue: 0,0:15:16.36,0:15:17.56,Default,,0,0,0,,Oh, it's you.
+Dialogue: 0,0:15:18.04,0:15:19.16,Default,,0,0,0,,Well, what do you want?
+Dialogue: 0,0:15:19.76,0:15:22.20,Default,,0,0,0,,No, no! No!
+Dialogue: 0,0:15:22.96,0:15:23.72,Default,,0,0,0,,Let me out!
+Dialogue: 0,0:15:23.84,0:15:25.20,Default,,0,0,0,,Let me outta here!
+Dialogue: 0,0:15:34.60,0:15:36.00,Default,,0,0,0,,So, Numbuh 3,
+Dialogue: 0,0:15:36.92,0:15:40.48,Default,,0,0,0,,so, is this guy like the most\Nimportant kid in the universe?
+Dialogue: 0,0:15:40.84,0:15:42.00,Default,,0,0,0,,Or something?
+Dialogue: 0,0:15:42.96,0:15:45.08,Default,,0,0,0,,Operating room... where?
+Dialogue: 0,0:15:45.20,0:15:46.12,Default,,0,0,0,,Fifth floor.
+Dialogue: 0,0:15:48.44,0:15:49.72,Default,,0,0,0,,Hey, wait up.
+Dialogue: 0,0:15:50.76,0:15:55.52,Default,,0,0,0,,Well, um... you must really\Nlike this guy, huh?
+Dialogue: 0,0:15:55.64,0:15:57.32,Default,,0,0,0,,I don't like him, Numbuh 4.
+Dialogue: 0,0:15:57.88,0:15:59.20,Default,,0,0,0,,I love him!
+Dialogue: 0,0:16:09.04,0:16:09.92,Default,,0,0,0,,Babies?
+Dialogue: 0,0:16:10.04,0:16:12.08,Default,,0,0,0,,What are babies\Ndoing in the hospital?
+Dialogue: 0,0:16:12.52,0:16:13.92,Default,,0,0,0,,Unless the adults are
+Dialogue: 0,0:16:14.04,0:16:16.92,Default,,0,0,0,,experimenting on babies\Nto turn them into adults faster.
+Dialogue: 0,0:16:17.20,0:16:19.56,Default,,0,0,0,,I've got to set these babies free!
+Dialogue: 0,0:16:21.80,0:16:22.60,Default,,0,0,0,,What the...
+Dialogue: 0,0:16:30.92,0:16:35.44,Default,,0,0,0,,Hey, Numbuh 3,\NI totally lost Numbuh 5,
+Dialogue: 0,0:16:35.56,0:16:36.76,Default,,0,0,0,,and we still haven't\Nbeen able to find...
+Dialogue: 0,0:16:36.88,0:16:39.52,Default,,0,0,0,,Oh, boy, what a day!
+Dialogue: 0,0:16:39.64,0:16:42.16,Default,,0,0,0,,With the needles and the plasma
+Dialogue: 0,0:16:42.28,0:16:44.12,Default,,0,0,0,,and the scalpels and the...
+Dialogue: 0,0:16:44.24,0:16:45.24,Default,,0,0,0,,Dr. Lincoln?
+Dialogue: 0,0:16:45.36,0:16:47.72,Default,,0,0,0,,Oh, Dr. Lincoln, did you fix him?
+Dialogue: 0,0:16:47.84,0:16:49.48,Default,,0,0,0,,Oh, please tell me he's okay.
+Dialogue: 0,0:16:49.84,0:16:51.64,Default,,0,0,0,,Please, please, please, please!
+Dialogue: 0,0:16:52.56,0:16:54.64,Default,,0,0,0,,Uh, I'm sorry, kids.
+Dialogue: 0,0:16:54.76,0:16:56.68,Default,,0,0,0,,We tried everything... with the
+Dialogue: 0,0:16:56.80,0:16:59.84,Default,,0,0,0,,clamps and the sutures and, oh...
+Dialogue: 0,0:16:59.96,0:17:02.32,Default,,0,0,0,,you know what I'm talking about.
+Dialogue: 0,0:17:02.56,0:17:04.12,Default,,0,0,0,,You... you mean?
+Dialogue: 0,0:17:04.24,0:17:07.28,Default,,0,0,0,,There's nothing more\Nwe can do, kids.
+Dialogue: 0,0:17:08.24,0:17:09.04,Default,,0,0,0,,There's...
+Dialogue: 0,0:17:09.68,0:17:14.40,Default,,0,0,0,,nothing they can do?
+Dialogue: 0,0:17:14.72,0:17:18.12,Default,,0,0,0,,Maybe they can't, but I can!
+Dialogue: 0,0:17:19.20,0:17:20.00,Default,,0,0,0,,Come on!
+Dialogue: 0,0:17:23.56,0:17:24.92,Default,,0,0,0,,She loves him?
+Dialogue: 0,0:17:25.68,0:17:27.72,Default,,0,0,0,,What's so special about him?
+Dialogue: 0,0:17:29.24,0:17:30.44,Default,,0,0,0,,What's he got that I ain't got?
+Dialogue: 0,0:17:30.56,0:17:31.76,Default,,0,0,0,,Hey! You're...
+Dialogue: 0,0:17:36.84,0:17:37.64,Default,,0,0,0,,Ew!
+Dialogue: 0,0:17:38.36,0:17:39.76,Default,,0,0,0,,Scalpel laser claw.
+Dialogue: 0,0:17:47.76,0:17:49.00,Default,,0,0,0,,Rebone-inator.
+Dialogue: 0,0:17:57.28,0:17:58.12,Default,,0,0,0,,Chili dog.
+Dialogue: 0,0:18:03.52,0:18:05.56,Default,,0,0,0,,Who says hospital food is no good?
+Dialogue: 0,0:18:06.36,0:18:08.08,Default,,0,0,0,,Is he gonna be okay?
+Dialogue: 0,0:18:08.48,0:18:09.40,Default,,0,0,0,,Okay?
+Dialogue: 0,0:18:09.76,0:18:11.72,Default,,0,0,0,,He's gonna be better than okay.
+Dialogue: 0,0:18:11.84,0:18:12.76,Default,,0,0,0,,He's gonna be...
+Dialogue: 0,0:18:17.72,0:18:18.88,Default,,0,0,0,,There you are.
+Dialogue: 0,0:18:19.56,0:18:23.32,Default,,0,0,0,,Would the patient like\Na speedy-recovery rainbow monkey?
+Dialogue: 0,0:18:25.40,0:18:29.24,Default,,0,0,0,,Or, would you prefer\Nyour brain scramblified?
+Dialogue: 0,0:18:31.48,0:18:32.84,Default,,0,0,0,,No-o-o-o-o-o-o!
+Dialogue: 0,0:18:33.24,0:18:36.16,Default,,0,0,0,,I won't let you hurt him!
+Dialogue: 0,0:18:38.80,0:18:41.44,Default,,0,0,0,,Nice try, kid next dorks.
+Dialogue: 0,0:18:41.64,0:18:44.64,Default,,0,0,0,,I'd love to finish you\Nand your teammates off,
+Dialogue: 0,0:18:44.88,0:18:46.84,Default,,0,0,0,,but I'm afraid you'll have\Nto wait until after
+Dialogue: 0,0:18:46.96,0:18:50.08,Default,,0,0,0,,I scramblify your\Nfellow operative's brain.
+Dialogue: 0,0:18:51.96,0:18:53.60,Default,,0,0,0,,So, now my friend,
+Dialogue: 0,0:18:54.00,0:18:56.56,Default,,0,0,0,,it looks like you are...
+Dialogue: 0,0:18:57.68,0:18:58.76,Default,,0,0,0,,a skunk?
+Dialogue: 0,0:18:59.04,0:19:00.56,Default,,0,0,0,,Not just any skunk!
+Dialogue: 0,0:19:00.68,0:19:03.88,Default,,0,0,0,,I've transformed Numbuh 6\Ninto a half-skunk,
+Dialogue: 0,0:19:04.00,0:19:05.84,Default,,0,0,0,,half Kids Next Door operative,
+Dialogue: 0,0:19:05.96,0:19:07.92,Default,,0,0,0,,half butt-kicking machine called
+Dialogue: 0,0:19:08.04,0:19:10.36,Default,,0,0,0,,R.O.B.O.B.R.A.D.L.E.Y.!
+Dialogue: 0,0:19:11.00,0:19:12.20,Default,,0,0,0,,R.O.B.O.B.R.A.D.L.E.Y.
+Dialogue: 0,0:19:12.32,0:19:13.28,Default,,0,0,0,,Robotic operative's
+Dialogue: 0,0:19:13.36,0:19:14.20,Default,,0,0,0,,ballistic, odour-blasting,
+Dialogue: 0,0:19:14.28,0:19:15.44,Default,,0,0,0,,rocket-armed derriere
+Dialogue: 0,0:19:15.52,0:19:17.12,Default,,0,0,0,,launches extreme yuckiness.
+Dialogue: 0,0:19:19.36,0:19:20.16,Default,,0,0,0,,What?
+Dialogue: 0,0:19:38.92,0:19:40.76,Default,,0,0,0,,Ew, that reeks!
+Dialogue: 0,0:19:42.24,0:19:43.60,Default,,0,0,0,,Stink! Stinky!
+Dialogue: 0,0:19:43.72,0:19:44.84,Default,,0,0,0,,Oh, that stinks!
+Dialogue: 0,0:19:49.00,0:19:50.84,Default,,0,0,0,,Guys, we got problems.
+Dialogue: 0,0:19:50.96,0:19:52.28,Default,,0,0,0,,My sister's here.
+Dialogue: 0,0:19:52.48,0:19:54.56,Default,,0,0,0,,I wouldn't worry about it,\NNumbuh 5.
+Dialogue: 0,0:19:54.76,0:19:57.68,Default,,0,0,0,,I think our little friend has\NCree right where he wants her.
+Dialogue: 0,0:19:57.96,0:20:00.96,Default,,0,0,0,,Isn't he wonderful?
+Dialogue: 0,0:20:01.08,0:20:01.88,Default,,0,0,0,,Uh, listen.
+Dialogue: 0,0:20:02.16,0:20:03.04,Default,,0,0,0,,Numbuh 3?
+Dialogue: 0,0:20:03.28,0:20:06.88,Default,,0,0,0,,I know you, uh, love this guy,
+Dialogue: 0,0:20:07.00,0:20:09.80,Default,,0,0,0,,but there's something that\NI have to say.
+Dialogue: 0,0:20:10.28,0:20:13.00,Default,,0,0,0,,Yes, Numbuh 4?
+Dialogue: 0,0:20:13.36,0:20:16.20,Default,,0,0,0,,Uh, I... uh, um...
+Dialogue: 0,0:20:16.56,0:20:19.80,Default,,0,0,0,,I wanted to tell you\Nthat I think that...
+Dialogue: 0,0:20:22.40,0:20:25.52,Default,,0,0,0,,Phew! You stink!
+Dialogue: 0,0:20:26.44,0:20:29.20,Default,,0,0,0,,You've got a lot of nerve, mister!\NI'll...
+Dialogue: 0,0:20:29.32,0:20:31.36,Default,,0,0,0,,You'll stink out the joint\Nis what you'll...
+Dialogue: 0,0:20:34.48,0:20:37.60,Default,,0,0,0,,Hey,\Nwhat's stinky Bradley doing here?
+Dialogue: 0,0:20:37.84,0:20:39.92,Default,,0,0,0,,We sent Numbuh 6 to spy on Cree.
+Dialogue: 0,0:20:40.04,0:20:42.44,Default,,0,0,0,,Of course, he didn't expect\Nto visit a hospital,
+Dialogue: 0,0:20:42.56,0:20:44.16,Default,,0,0,0,,but like any good operative,
+Dialogue: 0,0:20:44.28,0:20:46.48,Default,,0,0,0,,he found a way\Nto complete his assignment.
+Dialogue: 0,0:20:46.80,0:20:48.16,Default,,0,0,0,,Wait a second.
+Dialogue: 0,0:20:48.36,0:20:50.56,Default,,0,0,0,,We came here to protect Bradley?
+Dialogue: 0,0:20:51.16,0:20:53.92,Default,,0,0,0,,Then... you... love...
+Dialogue: 0,0:20:54.64,0:20:55.52,Default,,0,0,0,,Hey!
+Dialogue: 0,0:20:55.64,0:20:58.92,Default,,0,0,0,,You still think that stupid\Nskunk is your baby?
+Dialogue: 0,0:20:59.88,0:21:00.80,Default,,0,0,0,,Come on, guys.
+Dialogue: 0,0:21:01.08,0:21:02.44,Default,,0,0,0,,Let's beat it before somebody
+Dialogue: 0,0:21:02.56,0:21:04.80,Default,,0,0,0,,sees what you did\Nto that operating room.
+Dialogue: 0,0:21:05.76,0:21:07.16,Default,,0,0,0,,Right, everybody, let's go.
+Dialogue: 0,0:21:08.20,0:21:12.08,Default,,0,0,0,,So, what did you really want\Nto tell me, Numbuh 4?
+Dialogue: 0,0:21:12.20,0:21:14.12,Default,,0,0,0,,Oh... um...
+Dialogue: 0,0:21:14.60,0:21:16.84,Default,,0,0,0,,Your... shoe's untied?
+Dialogue: 0,0:21:17.28,0:21:18.20,Default,,0,0,0,,No, it's not.
+Dialogue: 0,0:21:18.32,0:21:19.24,Default,,0,0,0,,Well, it was.
+Dialogue: 0,0:21:19.52,0:21:21.24,Default,,0,0,0,,- Nuh-uh.\N- Uh-huh.
+Dialogue: 0,0:21:21.36,0:21:22.76,Default,,0,0,0,,- Nuh-uh.\N- They were.
+Dialogue: 0,0:21:24.68,0:21:27.52,Default,,0,0,0,,Well, well,\Nif it isn't my oldest daughter.
+Dialogue: 0,0:21:27.64,0:21:29.44,Default,,0,0,0,,What are you... phew!
+Dialogue: 0,0:21:29.56,0:21:30.36,Default,,0,0,0,,We'd better operate
+Dialogue: 0,0:21:30.48,0:21:32.04,Default,,0,0,0,,immediately to remove\Nyour sweat glands!
+Dialogue: 0,0:21:32.16,0:21:32.88,Default,,0,0,0,,No, stop!
+Dialogue: 0,0:21:33.00,0:21:35.04,Default,,0,0,0,,It wasn't me, it was those kids!
